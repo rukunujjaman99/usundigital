@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>USUN Digital Agency</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet"/>
+<link rel="stylesheet" href="assets/css/style.css"/>
+
+</head>
+<body>
+
+<canvas id="stars-canvas"></canvas>
+<div id="cur"></div>
+<div id="cur-ring"></div>
+
+<!-- PRELOADER -->
+<div id="preloader">
+  <div class="pre-logo">US<span>UN</span></div>
+  <div class="pre-bar-wrap"><div class="pre-bar"></div></div>
+  <div class="pre-pct" id="prePct">0%</div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="site-nav" id="siteNav">
+  <div class="container">
+    <div class="d-flex align-items-center justify-content-between">
+      <a href="#" class="nav-logo">US<em>UN</em></a>
+      <button class="nav-toggle" id="navToggle"><i class="bi bi-list"></i></button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#works">Works</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#testimonials">Clients</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#cta" class="nav-cta">Start Project</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container position-relative" style="z-index:2">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <div class="hero-eyebrow"><span class="eyedot"></span>Now Accepting Projects — 2025</div>
+        <h1 class="hero-title">WE CRAFT<br><span class="stroke">DIGITAL</span><br><span class="gold">FUTURES</span></h1>
+        <p class="hero-sub">USUN is a full-spectrum digital agency turning ambitious ideas into products people remember — and businesses can't live without.</p>
+        <div class="hero-btns">
+          <a href="#works" class="btn-gold"><i class="bi bi-grid-3x3-gap-fill"></i>Our Work</a>
+          <a href="#services" class="btn-ghost"><i class="bi bi-arrow-down-right"></i>Services</a>
+        </div>
+        <div class="stats-row">
+          <div class="stat-item"><div class="stat-n"><span class="count" data-target="9">0</span><span>+</span></div><div class="stat-l">Years</div></div>
+          <div class="stat-item"><div class="stat-n"><span class="count" data-target="260">0</span><span>+</span></div><div class="stat-l">Projects</div></div>
+          <div class="stat-item"><div class="stat-n"><span class="count" data-target="98">0</span><span>%</span></div><div class="stat-l">Satisfied</div></div>
+          <div class="stat-item"><div class="stat-n"><span class="count" data-target="45">0</span><span>+</span></div><div class="stat-l">Team</div></div>
+        </div>
+        <div class="hero-scroll"><span class="scroll-line"></span>Scroll to explore</div>
+      </div>
+      <div class="col-lg-6">
+        <div class="hero-panel">
+          <div class="panel-glow"></div>
+          <div class="f-badge fb-1"><span class="fb-icon">🚀</span><div><div class="fb-t1">Project Launched</div><div class="fb-t2">2 mins ago</div></div></div>
+          <div class="f-badge fb-2"><span class="fb-icon">⚡</span><div><div class="fb-t1">99 Performance</div><div class="fb-t2">Lighthouse Score</div></div></div>
+          <div class="main-card">
+            <div class="card-topbar">
+              <span class="dot dr"></span><span class="dot dy"></span><span class="dot dg"></span>
+              <span class="card-url">usun.agency/dashboard</span>
+            </div>
+            <div class="card-inner">
+              <div class="metric-row">
+                <div class="metric"><div class="metric-v">2.1s</div><div class="metric-l">Load</div></div>
+                <div class="metric"><div class="metric-v">A+</div><div class="metric-l">SEO</div></div>
+                <div class="metric"><div class="metric-v">99</div><div class="metric-l">Perf</div></div>
+                <div class="metric"><div class="metric-v">100%</div><div class="metric-l">Mobile</div></div>
+              </div>
+              <div class="chart-lbl">Monthly Revenue Growth</div>
+              <div class="bars">
+                <div class="bar"></div><div class="bar"></div><div class="bar"></div>
+                <div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div>
+              </div>
+              <div style="display:flex;justify-content:space-between;margin-top:.5rem">
+                <span style="font-size:.62rem;color:var(--muted)">Jan</span>
+                <span style="font-size:.62rem;color:var(--muted)">Mar</span>
+                <span style="font-size:.62rem;color:var(--muted)">May</span>
+                <span style="font-size:.62rem;color:var(--muted)">Jul</span>
+              </div>
+              <div style="background:var(--dark3);border:1px solid var(--border);border-radius:10px;padding:.9rem;margin-top:1rem;display:flex;align-items:center;justify-content:space-between">
+                <div>
+                  <div style="font-size:.65rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em">Q3 Revenue</div>
+                  <div style="font-family:var(--font-display);font-size:1.6rem;color:var(--gold);line-height:1.2">$284K</div>
+                </div>
+                <div style="background:rgba(0,230,118,.12);color:var(--green);font-size:.75rem;font-weight:600;padding:.3rem .75rem;border-radius:100px">▲ +34%</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker-wrap">
+  <div class="ticker-track">
+    <span class="ticker-item">UI/UX Design <span style="opacity:.3">✦</span></span>
+    <span class="ticker-item">Web Development <span style="opacity:.3">✦</span></span>
+    <span class="ticker-item">Mobile Apps <span style="opacity:.3">✦</span></span>
+    <span class="ticker-item">Brand Identity <span style="opacity:.3">✦</span></span>
+    <span class="ticker-item">SEO Strategy <span style="opacity:.3">✦</span></span>
+    <span class="ticker-item">Digital Marketing <span style="opacity:.3">✦</span></span>
+    <span class="ticker-item">Motion Design <span style="opacity:.3">✦</span></span>
+    <span class="ticker-item">E-Commerce <span style="opacity:.3">✦</span></span>
+    <span class="ticker-item">UI/UX Design <span style="opacity:.3">✦</span></span>
+    <span class="ticker-item">Web Development <span style="opacity:.3">✦</span></span>
+    <span class="ticker-item">Mobile Apps <span style="opacity:.3">✦</span></span>
+    <span class="ticker-item">Brand Identity <span style="opacity:.3">✦</span></span>
+    <span class="ticker-item">SEO Strategy <span style="opacity:.3">✦</span></span>
+    <span class="ticker-item">Digital Marketing <span style="opacity:.3">✦</span></span>
+    <span class="ticker-item">Motion Design <span style="opacity:.3">✦</span></span>
+    <span class="ticker-item">E-Commerce <span style="opacity:.3">✦</span></span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services" class="section-pad">
+  <div class="container">
+    <div class="row align-items-end mb-5">
+      <div class="col-lg-6 rv">
+        <div class="tag">What We Do</div>
+        <h2 class="section-h">Services That<br><span class="hl">Scale</span> You</h2>
+      </div>
+      <div class="col-lg-6 rv" data-delay="2">
+        <p style="color:var(--muted);font-size:.9rem;line-height:1.8;max-width:420px;margin-left:auto">From brand inception to full digital ecosystem — we deliver work that performs, converts, and endures.</p>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4 rv" data-delay="1"><div class="service-card"><div class="svc-icon ic-a"><i class="bi bi-palette2"></i></div><span class="svc-num">01</span><div class="svc-name">UI / UX Design</div><p class="svc-desc">Interfaces built on user psychology. We design digital products that feel inevitable — beautiful, intuitive, impossible to stop using.</p><a href="#" class="svc-link">Explore <i class="bi bi-arrow-right"></i></a></div></div>
+      <div class="col-md-6 col-lg-4 rv" data-delay="2"><div class="service-card"><div class="svc-icon ic-b"><i class="bi bi-code-slash"></i></div><span class="svc-num">02</span><div class="svc-name">Web Development</div><p class="svc-desc">Blazing-fast, bulletproof websites and web apps. React, Next.js, Node — whatever the stack demands for peak performance.</p><a href="#" class="svc-link">Explore <i class="bi bi-arrow-right"></i></a></div></div>
+      <div class="col-md-6 col-lg-4 rv" data-delay="3"><div class="service-card"><div class="svc-icon ic-c"><i class="bi bi-phone"></i></div><span class="svc-num">03</span><div class="svc-name">Mobile Apps</div><p class="svc-desc">Native iOS & Android or cross-platform — we build mobile experiences people actually keep on their phones.</p><a href="#" class="svc-link">Explore <i class="bi bi-arrow-right"></i></a></div></div>
+      <div class="col-md-6 col-lg-4 rv" data-delay="1"><div class="service-card"><div class="svc-icon ic-d"><i class="bi bi-graph-up-arrow"></i></div><span class="svc-num">04</span><div class="svc-name">SEO & Analytics</div><p class="svc-desc">Data-driven SEO that drives compounding organic growth. We make sure the right people find you — and stay.</p><a href="#" class="svc-link">Explore <i class="bi bi-arrow-right"></i></a></div></div>
+      <div class="col-md-6 col-lg-4 rv" data-delay="2"><div class="service-card"><div class="svc-icon ic-e"><i class="bi bi-megaphone"></i></div><span class="svc-num">05</span><div class="svc-name">Digital Marketing</div><p class="svc-desc">Full-funnel campaigns across paid, social and organic channels — every dollar tracked, every outcome optimised.</p><a href="#" class="svc-link">Explore <i class="bi bi-arrow-right"></i></a></div></div>
+      <div class="col-md-6 col-lg-4 rv" data-delay="3"><div class="service-card"><div class="svc-icon ic-f"><i class="bi bi-gem"></i></div><span class="svc-num">06</span><div class="svc-name">Brand Identity</div><p class="svc-desc">Logos, typography systems, colour palettes and guidelines that make an unforgettable first impression — and last.</p><a href="#" class="svc-link">Explore <i class="bi bi-arrow-right"></i></a></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section-pad">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5 rv-left">
+        <div style="position:relative">
+          <div class="about-img-box">
+            <div class="ab-visual">
+              <div class="ab-circle ab-c1"></div>
+              <div class="ab-circle ab-c2"></div>
+              <div class="ab-circle ab-c3"></div>
+              <div class="ab-logo">USUN</div>
+            </div>
+            <div class="ab-bottom">
+              <div><div class="ab-lbl">Founded</div><div class="ab-val">2016</div></div>
+              <div><div class="ab-lbl">Clients</div><div class="ab-val">130+</div></div>
+              <div><div class="ab-lbl">Awards</div><div class="ab-val">28</div></div>
+            </div>
+          </div>
+          <div class="about-float">
+            <div class="afc-n">4.9<span style="font-size:1rem;color:var(--gold)">★</span></div>
+            <div class="afc-l">Average Rating</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-7 rv-right">
+        <div class="tag">About USUN</div>
+        <h2 class="section-h" style="margin-bottom:1.5rem">More Than an <span class="hl">Agency</span><br>— a Growth Partner</h2>
+        <p style="color:var(--muted);font-size:.92rem;line-height:1.85;margin-bottom:2rem">We are a team of strategists, designers, engineers, and storytellers who believe digital products should do more than look good — they should work hard for your business. Since 2016 we have partnered with startups and enterprises across three continents.</p>
+        <ul class="about-points">
+          <li><div class="ap-icon"><i class="bi bi-lightning-charge-fill"></i></div><div><strong style="color:var(--white);font-weight:600">Speed without compromise</strong><br>Our agile process means you get a working product quickly, then we iterate to perfection together.</div></li>
+          <li><div class="ap-icon"><i class="bi bi-shield-check"></i></div><div><strong style="color:var(--white);font-weight:600">Performance-first engineering</strong><br>Every project is built for speed, accessibility and scalability from day one — not bolted on later.</div></li>
+          <li><div class="ap-icon"><i class="bi bi-people-fill"></i></div><div><strong style="color:var(--white);font-weight:600">Dedicated cross-functional teams</strong><br>You get a dedicated pod of designer + developer + strategist, not a rotating cast of strangers.</div></li>
+        </ul>
+        <a href="#cta" class="btn-gold" style="margin-top:2rem;display:inline-flex">Meet the Team <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORKS -->
+<section id="works" class="section-pad">
+  <div class="container">
+    <div class="d-flex flex-wrap justify-content-between align-items-end mb-4 rv">
+      <div><div class="tag">Portfolio</div><h2 class="section-h">Selected <span class="hl">Works</span></h2></div>
+      <a href="#" class="btn-ghost mt-3 mt-md-0" style="font-size:.85rem;padding:.55rem 1.3rem">All Projects <i class="bi bi-arrow-right"></i></a>
+    </div>
+    <div class="works-tabs rv" data-delay="2">
+      <button class="wtab on" data-f="all">All</button>
+      <button class="wtab" data-f="web">Web</button>
+      <button class="wtab" data-f="app">Mobile</button>
+      <button class="wtab" data-f="brand">Branding</button>
+    </div>
+    <div class="works-grid">
+      <div class="wc s7 rv" data-cat="web">
+        <div class="wc-img"><div class="wc-bg bg1"><div class="wc-mock"><div class="mock-browser"><div class="mb-bar"><span class="mb-d" style="background:#ff5f56"></span><span class="mb-d" style="background:#ffbd2e"></span><span class="mb-d" style="background:#27c93f"></span></div><div class="mb-body"><div class="mb-line" style="width:60%"></div><div class="mb-line" style="width:85%"></div><div class="mb-line" style="width:40%"></div><div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px"><div style="height:35px;background:rgba(245,200,66,.1);border-radius:5px;border:1px solid rgba(245,200,66,.15)"></div><div style="height:35px;background:rgba(255,255,255,.04);border-radius:5px"></div></div></div></div></div></div><div class="wc-overlay"><div class="wc-btn"><i class="bi bi-arrow-up-right"></i></div></div></div>
+        <div class="wc-info"><div class="wc-tag">SaaS Platform · 2025</div><div class="wc-title">Lumina Analytics</div><div class="wc-sub">Real-time data dashboard with predictive AI</div></div>
+      </div>
+      <div class="wc s5 rv" data-delay="2" data-cat="brand">
+        <div class="wc-img"><div class="wc-bg bg2"><div class="wc-mock" style="flex-direction:column;gap:8px"><div style="font-family:var(--font-display);font-size:3rem;color:rgba(196,132,252,.9);letter-spacing:.05em;line-height:1">AURA</div><div style="width:40px;height:1.5px;background:rgba(196,132,252,.35)"></div><div style="font-size:.55rem;color:rgba(196,132,252,.5);letter-spacing:.3em;text-transform:uppercase">Studio</div></div></div><div class="wc-overlay"><div class="wc-btn"><i class="bi bi-arrow-up-right"></i></div></div></div>
+        <div class="wc-info"><div class="wc-tag">Branding · 2025</div><div class="wc-title">Aura Studio</div><div class="wc-sub">Full brand identity system</div></div>
+      </div>
+      <div class="wc s5 rv" data-delay="1" data-cat="app">
+        <div class="wc-img"><div class="wc-bg bg3"><div class="wc-mock"><div style="width:85px;background:rgba(255,255,255,.05);border:1px solid rgba(245,115,22,.2);border-radius:16px;padding:10px"><div style="background:rgba(245,115,22,.2);border-radius:10px;height:32px;margin-bottom:7px;display:flex;align-items:center;justify-content:center"><i class="bi bi-lightning-charge-fill" style="color:#f97316"></i></div><div style="height:5px;background:rgba(255,255,255,.07);border-radius:3px;margin-bottom:4px"></div><div style="height:5px;background:rgba(255,255,255,.05);border-radius:3px;width:65%;margin-bottom:4px"></div><div style="height:5px;background:rgba(255,255,255,.05);border-radius:3px;width:80%"></div></div></div></div><div class="wc-overlay"><div class="wc-btn"><i class="bi bi-arrow-up-right"></i></div></div></div>
+        <div class="wc-info"><div class="wc-tag">Mobile App · 2024</div><div class="wc-title">Volt Finance</div><div class="wc-sub">Personal budgeting & investment tracking</div></div>
+      </div>
+      <div class="wc s7 rv" data-delay="2" data-cat="web">
+        <div class="wc-img"><div class="wc-bg bg4"><div class="wc-mock"><div class="mock-browser" style="width:82%"><div class="mb-bar"><span class="mb-d" style="background:#ff5f56"></span><span class="mb-d" style="background:#ffbd2e"></span><span class="mb-d" style="background:#27c93f"></span></div><div class="mb-body"><div style="display:flex;align-items:center;gap:6px;margin-bottom:8px"><div style="width:22px;height:22px;border-radius:50%;background:rgba(0,230,118,.25)"></div><div style="flex:1"><div class="mb-line" style="width:45%;margin-bottom:3px"></div><div class="mb-line" style="width:28%"></div></div></div><div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:5px"><div style="height:30px;background:rgba(0,230,118,.07);border-radius:5px;border:1px solid rgba(0,230,118,.12)"></div><div style="height:30px;background:rgba(0,230,118,.05);border-radius:5px"></div><div style="height:30px;background:rgba(0,230,118,.07);border-radius:5px"></div></div></div></div></div></div><div class="wc-overlay"><div class="wc-btn"><i class="bi bi-arrow-up-right"></i></div></div></div>
+        <div class="wc-info"><div class="wc-tag">E-Commerce · 2024</div><div class="wc-title">Verdant Eco Store</div><div class="wc-sub">Sustainable marketplace with 3D product previews</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process" class="section-pad">
+  <div class="container">
+    <div class="row mb-5 rv"><div class="col-lg-6"><div class="tag">How We Work</div><h2 class="section-h">A Process Built<br>for <span class="hl">Results</span></h2></div></div>
+    <div class="row g-5">
+      <div class="col-lg-6 rv-left">
+        <div class="process-list">
+          <div class="proc-item active" onclick="setProc(this)"><div class="proc-num">01</div><div class="proc-body"><div class="proc-title">Discovery & Strategy</div><div class="proc-desc">We immerse in your world — your market, competitors, users and goals — to build a bulletproof strategic foundation before anything is designed.</div></div></div>
+          <div class="proc-item" onclick="setProc(this)"><div class="proc-num">02</div><div class="proc-body"><div class="proc-title">Design & Prototyping</div><div class="proc-desc">From wireframes to pixel-perfect prototypes. You interact with the vision before a single line of production code is written.</div></div></div>
+          <div class="proc-item" onclick="setProc(this)"><div class="proc-num">03</div><div class="proc-body"><div class="proc-title">Build & Engineer</div><div class="proc-desc">Our engineers write clean, scalable, tested code. Performance, accessibility and maintainability are non-negotiable defaults.</div></div></div>
+          <div class="proc-item" onclick="setProc(this)"><div class="proc-num">04</div><div class="proc-body"><div class="proc-title">Launch & Grow</div><div class="proc-desc">Rigorous QA, smooth deployment, post-launch monitoring. Then we help you scale, optimise and win more market share.</div></div></div>
+        </div>
+      </div>
+      <div class="col-lg-6 rv-right">
+        <div class="proc-visual">
+          <div class="pv-head"><div class="pv-title">Lumina Dashboard · Sprint 4</div><span class="pv-badge">Live</span></div>
+          <div class="pv-body">
+            <div class="pv-plbl"><span>Progress</span><span>72%</span></div>
+            <div class="pv-prog"><div class="pv-fill"></div></div>
+            <div class="pv-task"><span class="task-ic t-done"><i class="bi bi-check"></i></span><span style="color:var(--white)">Strategy & discovery</span></div>
+            <div class="pv-task"><span class="task-ic t-done"><i class="bi bi-check"></i></span><span style="color:var(--white)">Wireframes approved</span></div>
+            <div class="pv-task"><span class="task-ic t-done"><i class="bi bi-check"></i></span><span style="color:var(--white)">Design system built</span></div>
+            <div class="pv-task"><span class="task-ic t-active"><i class="bi bi-arrow-right"></i></span><span style="color:var(--gold)">Frontend development</span></div>
+            <div class="pv-task"><span class="task-ic t-pending"><i class="bi bi-circle"></i></span><span style="color:var(--muted)">API integration</span></div>
+            <div class="pv-task"><span class="task-ic t-pending"><i class="bi bi-circle"></i></span><span style="color:var(--muted)">QA & launch</span></div>
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.3rem;padding-top:1.3rem;border-top:1px solid var(--border)">
+              <div style="background:var(--dark3);border-radius:8px;padding:.75rem;text-align:center"><div style="font-family:var(--font-display);font-size:1.3rem;color:var(--gold)">9</div><div style="font-size:.62rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em">Days Left</div></div>
+              <div style="background:var(--dark3);border-radius:8px;padding:.75rem;text-align:center"><div style="font-family:var(--font-display);font-size:1.3rem;color:var(--green)">6</div><div style="font-size:.62rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em">Members</div></div>
+              <div style="background:var(--dark3);border-radius:8px;padding:.75rem;text-align:center"><div style="font-family:var(--font-display);font-size:1.3rem;color:#64b4ff">5</div><div style="font-size:.62rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em">Reviews</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="section-pad">
+  <div class="container">
+    <div class="d-flex flex-wrap justify-content-between align-items-end mb-5 rv">
+      <div><div class="tag">Testimonials</div><h2 class="section-h">Client <span class="hl">Stories</span></h2></div>
+      <div class="tnav">
+        <div class="tnav-btn" id="tPrev"><i class="bi bi-arrow-left"></i></div>
+        <div class="tnav-btn" id="tNext"><i class="bi bi-arrow-right"></i></div>
+      </div>
+    </div>
+    <div class="testi-slider rv">
+      <div class="testi-track" id="testiTrack">
+        <div class="tcard"><div class="tcard-stars">★★★★★</div><p class="tcard-text">"USUN transformed our SaaS platform from something we were embarrassed to show to our absolute standout product. Conversions jumped 43% within six weeks of launch."</p><div class="tcard-author"><div class="tcard-av av1">SK</div><div><div class="tcard-name">Sarah Kim</div><div class="tcard-role">CEO, Lumina Technologies</div></div></div></div>
+        <div class="tcard"><div class="tcard-stars">★★★★★</div><p class="tcard-text">"The brand identity USUN crafted for us is something we show off to every investor and partner. It perfectly captures who we are and where we're going."</p><div class="tcard-author"><div class="tcard-av av2">MR</div><div><div class="tcard-name">Marcus Reid</div><div class="tcard-role">Founder, Aura Studio</div></div></div></div>
+        <div class="tcard"><div class="tcard-stars">★★★★★</div><p class="tcard-text">"Our Volt app shipped on time, on budget, and immediately hit top-10 in the finance category. USUN's process is unlike any agency I've worked with before."</p><div class="tcard-author"><div class="tcard-av av3">JL</div><div><div class="tcard-name">James Liu</div><div class="tcard-role">CPO, Volt Finance</div></div></div></div>
+        <div class="tcard"><div class="tcard-stars">★★★★★</div><p class="tcard-text">"Revenue doubled in the first 6 months after launch. The SEO strategy alone paid back the project cost many times over. USUN is our permanent agency partner."</p><div class="tcard-author"><div class="tcard-av av4">EP</div><div><div class="tcard-name">Elena Park</div><div class="tcard-role">CMO, Verdant Brand</div></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" class="section-pad">
+  <div class="container">
+    <div class="text-center mb-5 rv">
+      <div class="tag" style="justify-content:center">Pricing</div>
+      <h2 class="section-h">Clear, Honest <span class="hl">Pricing</span></h2>
+      <p style="color:var(--muted);margin-top:1rem;max-width:420px;margin-left:auto;margin-right:auto;font-size:.88rem;line-height:1.8">Every plan includes our full support team. No hidden fees, no gotchas.</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-6 col-lg-4 rv" data-delay="1"><div class="p-card"><div class="p-name">Starter</div><p class="p-desc">For small businesses taking their first step online or refreshing a legacy presence.</p><div class="p-price"><sup>$</sup>1,200<span class="per"> / project</span></div><ul class="p-features"><li><i class="bi bi-check-circle-fill"></i>Up to 5 pages</li><li><i class="bi bi-check-circle-fill"></i>Responsive design</li><li><i class="bi bi-check-circle-fill"></i>Basic SEO setup</li><li><i class="bi bi-check-circle-fill"></i>30-day support</li><li class="off"><i class="bi bi-x-circle"></i>Custom animations</li><li class="off"><i class="bi bi-x-circle"></i>CMS integration</li></ul><a href="#cta" class="btn-p btn-p-outline">Get Started</a></div></div>
+      <div class="col-md-6 col-lg-4 rv" data-delay="2"><div class="p-card featured"><div class="p-pop">Most Popular</div><div class="p-name">Growth</div><p class="p-desc" style="color:rgba(106,116,144,.8)">For growing teams ready to seriously invest in their digital presence and conversion.</p><div class="p-price"><sup>$</sup>4,500<span class="per"> / project</span></div><ul class="p-features"><li><i class="bi bi-check-circle-fill"></i>Up to 15 pages</li><li><i class="bi bi-check-circle-fill"></i>Custom UI/UX design</li><li><i class="bi bi-check-circle-fill"></i>Full SEO strategy</li><li><i class="bi bi-check-circle-fill"></i>CMS integration</li><li><i class="bi bi-check-circle-fill"></i>Custom animations</li><li><i class="bi bi-check-circle-fill"></i>90-day support</li></ul><a href="#cta" class="btn-p btn-p-gold">Get Started</a></div></div>
+      <div class="col-md-6 col-lg-4 rv" data-delay="3"><div class="p-card"><div class="p-name">Enterprise</div><p class="p-desc">For organisations needing a fully custom digital ecosystem and an ongoing strategic partner.</p><div class="p-price" style="font-size:2.5rem">Custom<span class="per"> pricing</span></div><ul class="p-features"><li><i class="bi bi-check-circle-fill"></i>Unlimited scope</li><li><i class="bi bi-check-circle-fill"></i>Dedicated pod</li><li><i class="bi bi-check-circle-fill"></i>Full digital strategy</li><li><i class="bi bi-check-circle-fill"></i>Custom integrations</li><li><i class="bi bi-check-circle-fill"></i>24/7 priority support</li><li><i class="bi bi-check-circle-fill"></i>Monthly retainer</li></ul><a href="#cta" class="btn-p btn-p-outline">Contact Us</a></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="container">
+    <div class="cta-inner rv">
+      <div class="cta-orb cta-orb1"></div>
+      <div class="cta-orb cta-orb2"></div>
+      <div style="position:relative">
+        <div class="tag" style="justify-content:center;margin-bottom:1rem">Start a Project</div>
+        <h2 class="cta-h">Ready to Build<br><span class="gold">Something Great?</span></h2>
+        <p class="cta-p">Drop your email — we reply within 24 hours. No spam, no pressure, just a real conversation about your project.</p>
+        <div class="cta-form">
+          <input class="cta-input" type="email" placeholder="your@email.com" id="ctaEmail"/>
+          <button class="btn-gold" onclick="ctaSend()">Let's Talk <i class="bi bi-arrow-right"></i></button>
+        </div>
+        <div class="cta-ok" id="ctaOk"><i class="bi bi-check-circle-fill me-2"></i>We'll be in touch soon!</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6">
+        <div class="footer-logo">US<em>UN</em></div>
+        <p class="footer-desc">A digital agency building brands, experiences, and products that shape the future of business online.</p>
+        <div class="socials">
+          <a href="#" class="soc"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="soc"><i class="bi bi-linkedin"></i></a>
+          <a href="#" class="soc"><i class="bi bi-dribbble"></i></a>
+          <a href="#" class="soc"><i class="bi bi-behance"></i></a>
+          <a href="#" class="soc"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-3 col-6">
+        <div class="footer-h">Services</div>
+        <ul class="footer-ul"><li><a href="#">UI/UX Design</a></li><li><a href="#">Web Dev</a></li><li><a href="#">Mobile Apps</a></li><li><a href="#">SEO</a></li><li><a href="#">Branding</a></li></ul>
+      </div>
+      <div class="col-lg-2 col-md-3 col-6">
+        <div class="footer-h">Company</div>
+        <ul class="footer-ul"><li><a href="#">About</a></li><li><a href="#">Portfolio</a></li><li><a href="#">Careers</a></li><li><a href="#">Blog</a></li><li><a href="#">Contact</a></li></ul>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <div class="footer-h">Contact</div>
+        <ul class="footer-ul">
+          <li><a href="mailto:hello@usun.agency"><i class="bi bi-envelope" style="color:var(--gold)"></i>hello@usun.agency</a></li>
+          <li><a href="tel:+15550001234"><i class="bi bi-telephone" style="color:var(--gold)"></i>+1 (555) 000-1234</a></li>
+          <li><a href="#"><i class="bi bi-geo-alt" style="color:var(--gold)"></i>150 W 28th St, New York</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2025 USUN Digital Agency. All rights reserved.</div>
+      <div class="footer-links-bottom">
+        <a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookies</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="totop" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="bi bi-arrow-up"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
